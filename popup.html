@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 180px;
+      padding: 12px;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px;
+      cursor: pointer;
+      background-color: #0095f6;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    button + button {
+      margin-top: 8px;
+    }
+
+    button:hover:not(:disabled) {
+      background-color: #1877f2;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+      opacity: 0.65;
+    }
+
+    button.is-active {
+      background-color: #ed4956;
+    }
+
+    #statusText {
+      min-height: 28px;
+      margin: 10px 0 0;
+      color: #555;
+      font-size: 12px;
+      line-height: 1.3;
+    }
+  </style>
+</head>
+<body>
+  <h3>Auto Scroll</h3>
+  <button id="toggleBtn">Start</button>
+  <button id="nextBtn">Next</button>
+  <p id="statusText">Open Instagram to start.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
